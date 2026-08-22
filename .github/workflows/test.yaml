@@ -1,0 +1,11 @@
+name: test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: echo hello world
+        run: echo "hello world"
